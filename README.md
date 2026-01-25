@@ -10,51 +10,20 @@ I'm a **Software Developer** dedicated to crafting seamless, high-performance, a
 
 <p align="center"><b>Frontend & Mobile</b></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/React-white?style=social&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-white?style=social&logo=nextdotjs&logoColor=black" />
-  <img src="https://img.shields.io/badge/React_Native-white?style=social&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Redux-white?style=social&logo=redux&logoColor=764ABC" />
-  <img src="https://img.shields.io/badge/TailwindCSS-white?style=social&logo=tailwind-css&logoColor=38B2AC" />
-  <img src="https://img.shields.io/badge/Material_UI-white?style=social&logo=mui&logoColor=007FFF" />
-  <img src="https://img.shields.io/badge/Bootstrap-white?style=social&logo=bootstrap&logoColor=7952B3" />
+  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
+  <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
+  <img src="https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white" />
+  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Material%20UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
 </p>
 
 <p align="center"><b>Backend & Database</b></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-white?style=social&logo=node.js&logoColor=339933" />
-  <img src="https://img.shields.io/badge/Express.js-white?style=social&logo=express&logoColor=000000" />
-  <img src="https://img.shields.io/badge/NestJS-white?style=social&logo=nestjs&logoColor=E0234E" />
-  <img src="https://img.shields.io/badge/MongoDB-white?style=social&logo=mongodb&logoColor=47A248" />
-  <img src="https://img.shields.io/badge/MySQL-white?style=social&logo=mysql&logoColor=4479A1" />
-  <img src="https://img.shields.io/badge/Mongoose-white?style=social&logo=mongoose&logoColor=880000" />
-</p>
-
-<p align="center"><b>Tools & Others</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-white?style=social&logo=git&logoColor=F05033" />
-  <img src="https://img.shields.io/badge/Redis-white?style=social&logo=redis&logoColor=DC382D" />
-  <img src="https://img.shields.io/badge/Jest-white?style=social&logo=jest&logoColor=C21325" />
-  <img src="https://img.shields.io/badge/JWT-white?style=social&logo=json-web-tokens&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Postman-white?style=social&logo=postman&logoColor=FF6C37" />
-  <img src="https://img.shields.io/badge/VS_Code-white?style=social&logo=visual-studio-code&logoColor=007ACC" />
-</p>
-
----
-
-<p align="center"><b>📊 GitHub Stats</b></p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=momenul162&show_icons=true&theme=radical" alt="Momenul's Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=momenul162&layout=compact&theme=radical" alt="Top Languages" height="150" />
-</p>
-
----
-
-<p align="center"><b>📫 Connect with me</b></p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/md-momenul-islam-a84964292">
-    <img src="https://img.shields.io/badge/LinkedIn-white?style=social&logo=linkedin&logoColor=0077B5" />
-  </a>
-  <a href="mailto:momenul.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-white?style=social&logo=gmail&logoColor=D14836" />
-  </a>
-</p>
+  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" />
+  <img src="https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://
