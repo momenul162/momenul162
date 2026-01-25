@@ -38,14 +38,20 @@ I'm a **Software Developer** dedicated to crafting seamless, high-performance, a
 
 ---
 
-### 📊 GitHub Stats
-<p align="left">
+<p align="center"><b>📊 GitHub Stats</b></p>
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=momenul162&show_icons=true&theme=radical" alt="Momenul's Stats" height="150" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=momenul162&layout=compact&theme=radical" alt="Top Languages" height="150" />
 </p>
 
 ---
 
-### 📫 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-momenul-islam-a84964292)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:momenul.dev@gmail.com)
+<p align="center"><b>📫 Connect with me</b></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/md-momenul-islam-a84964292">
+    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:momenul.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
