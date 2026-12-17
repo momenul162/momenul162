@@ -19,9 +19,9 @@
 I work across one product end to end: the mobile app, the API under it, the web app on top, and the automation around it.
 
 - 📱 **Mobile:** prayer alarms, offline-first onboarding and auto-refreshing prayer times in an Expo / React Native app.
-- 🔁 **API migration:** moving a Rails API to **NestJS + GraphQL**, one controller at a time, matching its responses so the clients switch with no regressions. 430+ commits, and I run it in production.
+- 🔁 **API migration:** moving a Rails API to **NestJS + GraphQL**, one controller at a time, matching its responses so the clients switch with no regressions. <!--m:jsApiCommits-->430+<!--/m--> commits, and I run it in production.
 - 🌐 **New web app:** rebuilding the legacy Next.js site on **TanStack Start** on top of that API, page by page.
-- 🤖 **AI dev agents:** Claude Code agents that take assigned GitHub issues to tested pull requests, answer review feedback and fix CI. 50+ PRs so far.
+- 🤖 **AI dev agents:** Claude Code agents that take assigned GitHub issues to tested pull requests, answer review feedback and fix CI. <!--m:agentPrs-->50+<!--/m--> PRs so far.
 
 Most of this lives in private company repos, so my public repos are older side projects.
 
